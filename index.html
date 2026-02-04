@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lex & Vanguard | Despacho Jurídico</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .bg-gold { background-color: #C5A059; }
+        .text-gold { color: #C5A059; }
+        .border-gold { border-color: #C5A059; }
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-[#FDFDFD] text-gray-900">
+
+    <nav class="flex justify-between items-center px-10 py-6 absolute w-full z-10 text-white">
+        <div class="text-2xl font-bold tracking-tighter">LEX<span class="text-gold">&</span>VANGUARD</div>
+        <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest">
+            <a href="#inicio" class="hover:text-gold transition">Inicio</a>
+            <a href="#servicios" class="hover:text-gold transition">Áreas</a>
+            <a href="#sobre-nosotros" class="hover:text-gold transition">Nosotros</a>
+            <a href="#" class="bg-gold px-5 py-2 rounded-sm text-black font-bold">Consulta IA</a>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero-gradient h-screen flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-4xl">
+            <h1 class="text-5xl md:text-7xl mb-6">Justicia de Vanguardia.</h1>
+            <p class="text-lg md:text-xl font-light mb-10 opacity-90 max-w-2xl mx-auto">
+                Combinamos la maestría legal tradicional con tecnología de última generación para ofrecer soluciones ágiles y precisas.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#servicios" class="border border-white px-8 py-4 hover:bg-white hover:text-black transition uppercase text-xs tracking-widest font-bold">Ver Especialidades</a>
+                <a href="#bot" class="bg-gold px-8 py-4 text-black hover:bg-yellow-600 transition uppercase text-xs tracking-widest font-bold">Hablar con Asistente Virtual</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="py-24 px-10 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <span class="text-gold font-bold uppercase tracking-widest text-sm">Excelencia</span>
+            <h2 class="text-4xl mt-2">Áreas de Especialización</h2>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-12">
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden mb-4">
+                    <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&q=80&w=800" alt="Corporativo" class="grayscale hover:grayscale-0 transition duration-500 scale-100 group-hover:scale-105">
+                </div>
+                <h3 class="text-2xl mb-2">Derecho Corporativo</h3>
+                <p class="text-gray-500 font-light leading-relaxed">Asesoría integral para empresas en expansión y protección de activos transnacionales.</p>
+            </div>
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden mb-4">
+                    <img src="https://images.unsplash.com/photo-1450175847920-725411c12171?auto=format&fit=crop&q=80&w=800" alt="Litigio" class="grayscale hover:grayscale-0 transition duration-500 scale-100 group-hover:scale-105">
+                </div>
+                <h3 class="text-2xl mb-2">Litigio de Alta Complejidad</h3>
+                <p class="text-gray-500 font-light leading-relaxed">Defensa estratégica en procesos civiles y mercantiles con un enfoque de éxito del 95%.</p>
+            </div>
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden mb-4">
+                    <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=800" alt="Tecnología" class="grayscale hover:grayscale-0 transition duration-500 scale-100 group-hover:scale-105">
+                </div>
+                <h3 class="text-2xl mb-2">Tecnología & Propiedad</h3>
+                <p class="text-gray-500 font-light leading-relaxed">Protección de propiedad intelectual en la era digital y cumplimiento normativo de IA.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="bot" class="bg-[#1A1A1A] text-white py-20 px-10 overflow-hidden relative">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 items-center gap-16">
+            <div>
+                <span class="text-gold font-bold uppercase tracking-widest text-sm">Disponibilidad 24/7</span>
+                <h2 class="text-4xl md:text-5xl mt-4 mb-6 italic">Inicie su consulta ahora mismo.</h2>
+                <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                    Nuestro sistema inteligente procesa su caso de inmediato, permitiéndonos ofrecer una respuesta técnica en tiempo récord. Sin esperas, sin burocracia.
+                </p>
+                <button class="flex items-center space-x-4 border border-gold px-8 py-4 text-gold hover:bg-gold hover:text-black transition">
+                    <span class="font-bold uppercase tracking-tighter text-sm">Abrir Chat Legal</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                </button>
+            </div>
+            <div class="relative">
+                <div class="bg-white p-6 rounded-lg shadow-2xl text-black max-w-sm mx-auto transform rotate-3 hover:rotate-0 transition duration-500">
+                    <div class="flex items-center space-x-3 border-b pb-4 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-gold flex items-center justify-center text-white font-bold">LV</div>
+                        <div>
+                            <p class="font-bold text-sm">Asistente Legal IA</p>
+                            <p class="text-[10px] text-green-500 font-bold">● EN LÍNEA</p>
+                        </div>
+                    </div>
+                    <div class="space-y-4 mb-4">
+                        <p class="bg-gray-100 p-3 rounded-lg text-xs italic">"Bienvenido a Lex & Vanguard. ¿En qué área legal requiere asistencia hoy?"</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="border border-gray-300 px-3 py-1 rounded-full text-[10px] hover:border-gold cursor-pointer transition">Civil</span>
+                            <span class="border border-gray-300 px-3 py-1 rounded-full text-[10px] hover:border-gold cursor-pointer transition">Penal</span>
+                            <span class="border border-gray-300 px-3 py-1 rounded-full text-[10px] hover:border-gold cursor-pointer transition">Empresarial</span>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 p-2 border rounded text-xs text-gray-400">Escriba su mensaje...</div>
+                </div>
+                <div class="absolute -top-10 -right-10 w-64 h-64 bg-gold opacity-10 rounded-full blur-3xl"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 px-10 border-t border-gray-100 text-center">
+        <div class="text-xl font-bold tracking-tighter mb-4">LEX<span class="text-gold">&</span>VANGUARD</div>
+        <p class="text-gray-400 text-sm">© 2026 Todos los derechos reservados. Tecnología impulsada por [Tu Nombre/BotSystem].</p>
+    </footer>
+
+</body>
+</html>
